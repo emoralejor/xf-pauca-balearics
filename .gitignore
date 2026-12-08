@@ -3,7 +3,3 @@ spread_models/.venv/
 spread_models/results/
 spread_models/**/__pycache__/
 spread_models/*.egg-info/
-spread_models/.venv/
-spread_models/results/
-spread_models/**/__pycache__/
-spread_models/*.egg-info/
