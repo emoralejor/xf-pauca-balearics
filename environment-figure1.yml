@@ -1,0 +1,7 @@
+name: xf-figure1
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - matplotlib-base>=3.8
+  - numpy>=1.24
