@@ -225,17 +225,18 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--outdir", type=Path, default=Path(__file__).resolve().parent,
-        help="directory to write Figure1_study_area.png into",
+        help="directory to write Figure1.png and Figure1.pdf into",
     )
     args = parser.parse_args()
 
     apply_style()
     fig = build_figure(load_land())
     args.outdir.mkdir(parents=True, exist_ok=True)
-    out = args.outdir / "Figure1_study_area.png"
-    fig.savefig(out)
+    for ext in ("png", "pdf"):
+        out = args.outdir / f"Figure1.{ext}"
+        fig.savefig(out)
+        print(f"wrote {out}")
     plt.close(fig)
-    print(f"wrote {out}")
 
 
 if __name__ == "__main__":
