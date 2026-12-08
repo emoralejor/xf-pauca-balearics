@@ -79,6 +79,6 @@ final <- ggdraw(p) +
   draw_label(expression(italic("Coffea")*" sp = 4"),
              x=CF_X+CF_W/2, y=CF_Y-0.025, hjust=0.5, vjust=1, size=12, colour="#5d4037")
 
-ggsave("figures/Figure1.pdf", final, width=11.5, height=10, device=cairo_pdf)
-ggsave("figures/Figure1.png", final, width=11.5, height=10, dpi=150, type="cairo")
+ggsave("figures/Figure2.pdf", final, width=11.5, height=10, device=cairo_pdf)
+ggsave("figures/Figure2.png", final, width=11.5, height=10, dpi=150, type="cairo")
 cat("hecho\n")

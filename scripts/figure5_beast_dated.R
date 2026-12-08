@@ -62,6 +62,6 @@ p <- p +
   annotate("text", x=1888, y=yr[2]-1.2, label="France",     color=c_fra, hjust=0, size=TS, fontface="bold") +
   annotate("text", x=1888, y=yr[2]-2.2, label="Costa Rica", color=c_cr,  hjust=0, size=TS, fontface="bold")
 
-ggsave("figures/Figure4.pdf", p, width=9.5, height=6.8, device=cairo_pdf)
-ggsave("figures/Figure4.png", p, width=9.5, height=6.8, dpi=150, type="cairo")
+ggsave("figures/Figure5.pdf", p, width=9.5, height=6.8, device=cairo_pdf)
+ggsave("figures/Figure5.png", p, width=9.5, height=6.8, dpi=150, type="cairo")
 cat("hecho\n")

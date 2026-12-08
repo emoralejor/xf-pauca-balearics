@@ -107,6 +107,6 @@ Dmap <- ggplot()+
 left <- (B / C) + plot_layout(heights=c(1.35,0.65))
 bottom <- (left | Dmap) + plot_layout(widths=c(1.5,0.82))
 fig <- A / bottom + plot_layout(heights=c(3,1.25)) + plot_annotation(tag_levels="A")
-ggsave("figures/Figure2.pdf", fig, width=12, height=11, device=cairo_pdf)
-ggsave("figures/Figure2.png", fig, width=12, height=11, dpi=150, type="cairo")
+ggsave("figures/Figure4.pdf", fig, width=12, height=11, device=cairo_pdf)
+ggsave("figures/Figure4.png", fig, width=12, height=11, dpi=150, type="cairo")
 cat("hecho; n =",n,"\n")
