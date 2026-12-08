@@ -56,6 +56,6 @@ p<-p+
   cl(node_A,"Lineage A",o2,"grey20","black",3.5,2.8,90,0.5)+
   cl(node_B,"Lineage B",o2,"grey20","black",3.5,2.8,90,0.5)
 
-ggsave("figures/FigureS2.pdf",p,width=7.6,height=6.5,device=cairo_pdf)
-ggsave("figures/FigureS2.png",p,width=7.6,height=6.5,dpi=150,type="cairo")
+ggsave("figures/FigureS5.pdf",p,width=7.6,height=6.5,device=cairo_pdf)
+ggsave("figures/FigureS5.png",p,width=7.6,height=6.5,dpi=150,type="cairo")
 cat("hecho\n")

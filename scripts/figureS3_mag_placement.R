@@ -25,6 +25,6 @@ p <- ggtree(trg, aes(color=group), size=0.45) %<+% dl +
   theme(plot.title=element_text(size=11,face="bold")) + coord_cartesian(clip="off") +
   theme(plot.margin=margin(6,80,6,6))
 
-ggsave("figures/FigureS3_mag.pdf", p, width=9, height=11, device=cairo_pdf)
-ggsave("figures/FigureS3_mag.png", p, width=9, height=11, dpi=150, type="cairo")
+ggsave("figures/FigureS3.pdf", p, width=9, height=11, device=cairo_pdf)
+ggsave("figures/FigureS3.png", p, width=9, height=11, dpi=150, type="cairo")
 cat("hecho\n")

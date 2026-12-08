@@ -71,6 +71,6 @@ p <- p + seg(yI[1],yI[2],green)  + lab(yI[1],yI[2],"Lineage I (South American: B
          seg(yII[1],yII[2],blue) + lab(yII[1],yII[2],"Lineage II (C. America–Andean coffee)",blue) +
          seg(yIB[1],yIB[2],orange)+ lab(yIB[1],yIB[2],"Ibiza, ST80",orange)
 
-ggsave("figures/FigureS1.pdf", p, width=11.5, height=10, device=cairo_pdf)
-ggsave("figures/FigureS1.png", p, width=11.5, height=10, dpi=150, type="cairo")
+ggsave("figures/FigureS2.pdf", p, width=11.5, height=10, device=cairo_pdf)
+ggsave("figures/FigureS2.png", p, width=11.5, height=10, dpi=150, type="cairo")
 cat("hecho\n")
