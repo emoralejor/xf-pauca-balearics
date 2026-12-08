@@ -165,12 +165,34 @@ Set `config.WHITE_LOGISTIC_R` to a number to override.
 
 ## 8. References
 
-* Bodino N *et al.* (2021). Dispersal of *Philaenus spumarius*. *Environ Entomol* 50(2). https://doi.org/10.1093/ee/nvaa140
-* Casarin N *et al.* (2023). Dispersal abilities of Aphrophoridae. *J Pest Sci*. https://doi.org/10.1007/s10340-022-01562-9
-* Chapman D *et al.* (2025). Modelling plant disease spread and containment. *PLoS Comput Biol* 21(10): e1013539. https://doi.org/10.1371/journal.pcbi.1013539
-* Giménez-Romero À, Moralejo E, Matías MA (2023). A compartmental model for *X. fastidiosa* diseases. *Phytopathology* 113: 1686–1696.
-* White SM *et al.* (2017). Modelling the spread and control of *X. fastidiosa*. *Biol Invasions* 19: 1825–1837. https://doi.org/10.1007/s10530-017-1393-5
-* White SM *et al.* (2020). Estimating the epidemiology of emerging *X. fastidiosa* outbreaks in olives. *Plant Pathol* 69(8).
+Bodino, N., Cavalieri, V., Dongiovanni, C., Simonetto, A., Saladini, M. A., Plazio, E.,
+Gilioli, G., Molinatto, G., Saponari, M., & Bosco, D. (2021). Dispersal of *Philaenus
+spumarius* (Hemiptera: Aphrophoridae), a vector of *Xylella fastidiosa*, in olive grove
+and meadow agroecosystems. *Environmental Entomology*, *50*(2), 267–279.
+https://doi.org/10.1093/ee/nvaa140
+
+Casarin, N., Hasbroucq, S., Carestia, G., Glibert, A., Bragard, C., & Grégoire, J.-C.
+(2023). Investigating dispersal abilities of Aphrophoridae in European temperate regions
+to assess the threat of potential *Xylella fastidiosa*-based pathosystems. *Journal of
+Pest Science*, *96*(2), 471–488. https://doi.org/10.1007/s10340-022-01562-9
+
+Chapman, D., Occhibove, F., Bullock, J. M., Beck, P. S. A., Navas-Cortés, J. A., &
+White, S. M. (2025). Modelling plant disease spread and containment: Simulation and
+approximate Bayesian computation for *Xylella fastidiosa* in Puglia, Italy. *PLOS
+Computational Biology*, *21*(10), e1013539. https://doi.org/10.1371/journal.pcbi.1013539
+
+Giménez-Romero, À., Moralejo, E., & Matías, M. A. (2023). A compartmental model for
+*Xylella fastidiosa* diseases with explicit vector seasonal dynamics. *Phytopathology*,
+*113*(9), 1686–1696. https://doi.org/10.1094/PHYTO-11-22-0428-V
+
+White, S. M., Bullock, J. M., Hooftman, D. A. P., & Chapman, D. S. (2017). Modelling the
+spread and control of *Xylella fastidiosa* in the early stages of invasion in Apulia,
+Italy. *Biological Invasions*, *19*(6), 1825–1837.
+https://doi.org/10.1007/s10530-017-1393-5
+
+White, S. M., Navas-Cortés, J. A., Bullock, J. M., Boscia, D., & Chapman, D. S. (2020).
+Estimating the epidemiology of emerging *Xylella fastidiosa* outbreaks in olives. *Plant
+Pathology*, *69*(8), 1403–1413. https://doi.org/10.1111/ppa.13238
 
 ## 9. Citing / archiving
 
