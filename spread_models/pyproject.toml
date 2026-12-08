@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xfspread"
+version = "1.0.0"
+description = "Spatially explicit spread models dating the introduction of Xylella fastidiosa subsp. pauca ST53 (Mallorca) and ST80 (Ibiza)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+include = ["xfspread*"]
+
+[tool.pytest.ini_options]
+markers = ["slow: calibration runs that take a minute or more"]
